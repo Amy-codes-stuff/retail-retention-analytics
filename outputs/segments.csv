@@ -1,0 +1,7 @@
+segment,customers,net_revenue,revenue_share_pct,avg_recency_days,avg_orders
+Champions,1463,11501279.0,70.1,21.0,15.6
+Loyal,1216,2418518.74,14.7,78.0,5.4
+"At risk, high value",519,1360535.13,8.3,360.0,6.1
+Lapsed,1823,692371.16,4.2,444.0,1.6
+New or occasional,446,239598.77,1.5,28.0,1.5
+Needs attention,385,201019.91,1.2,106.0,1.4
